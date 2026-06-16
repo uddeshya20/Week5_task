@@ -1,0 +1,11 @@
+Order_ID,Customer_ID,Product_Category,Order_Date,Sales_Amount,Quantity
+1001,201,Electronics,2025-01-15,1200.50,1
+1002,202,Clothing,2025-01-18,45.00,2
+1003,203,Home Decor,2025-02-10,350.00,1
+1004,201,Books,2025-02-14,25.99,3
+1005,204,Electronics,2025-03-01,899.00,1
+1006,205,Clothing,2025-03-12,120.00,1
+1007,202,Electronics,2025-04-05,1450.00,2
+1008,203,Books,2025-04-20,15.50,1
+1009,206,Home Decor,2025-05-02,540.00,1
+1010,204,Electronics,2025-05-25,1100.00,1
